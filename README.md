@@ -93,8 +93,8 @@ I am seeking Summer 2027 internship opportunities in:
 
 ## Certifications
 
-- CS50x: Introduction to Computer Science - Harvard University (2026)
-- Google Data Analytics Professional Certificate - Google / Coursera (2026)
+- [CS50x: Introduction to Computer Science](https://courses.edx.org/certificates/b2ec33da319341c78edb30102d8cd441) - Harvard University (2026)
+- [Google Data Analytics Professional Certificate](https://www.coursera.org/account/accomplishments/specialization/certificate/CTBUIGKZZNVP) - Google / Coursera (2026)
 
 ## Languages
 
