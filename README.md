@@ -1,50 +1,110 @@
-Hi, I'm Caio Vieira Deslandes
+# Hi, I'm Caio Vieira Deslandes
 
-Computer Information Systems student at Kent State University interested in IT Support, Help Desk, Software Development, and Data Analytics.
-Kent, Ohio, USA
-Seeking internship and student opportunities in Information Technology.
+**Computer Information Systems | Data Analytics | Business Systems | IT Systems**
 
- About Me
+Kent State University | Kent, Ohio, USA  
+Expected Graduation: December 2027  
+Seeking Summer 2027 Internship Opportunities
 
-I'm a Computer Information Systems student at Kent State University with an interest in IT support, help desk, software development, data analytics, and technology.
+## About Me
 
-I enjoy developing my programming and analytical skills through academic coursework, certifications, and hands-on projects.
+I am a Computer Information Systems student at Kent State University with a minor in Game Programming. I also hold an Associate of Science degree.
 
-I'm currently looking for internship opportunities where I can apply my technical skills, gain professional experience, and contribute to real-world projects.
+My professional interests focus on applying technology and data to solve business problems, improve organizational processes, and support data-driven decision-making.
 
-Technical Skills
+I am seeking Summer 2027 internship opportunities in:
 
-Programming Languages:
-Python • C • C++
-
-Data & Databases:
-SQL • Data Analysis
-
-Tools & Technologies:
-Git • GitHub
-
- Education
-
-Kent State University
-Bachelor of Science in Computer Information Systems
-Minor in Game Programming
-Expected Graduation: December 2027
-
- Certifications
-
-- CS50x – Introduction to Computer Science, Harvard University
-- Google Data Analytics Professional Certificate
-
- Current Focus
-
-- Software Development
+- Information Systems
+- Business Systems Analysis
+- IT Business Analysis
 - Data Analytics
-- Python Programming
-- SQL and Databases
-- Building practical technology projects
+- Business Intelligence
+- Database Management
+- IT Systems and Technical Support
+- Application Development
 
- Let's Connect
+## Technical Skills
 
-I'm interested in internship opportunities in software development, data analytics, and other Information Technology roles.
+### Data Analytics & Business Intelligence
 
- LinkedIn: www.linkedin.com/in/caio-vieira-deslandes-40a06a285
+- Python, SQL
+- PostgreSQL, SQLite
+- Tableau, Matplotlib
+- Data Cleaning and Transformation
+- Data Visualization and Reporting
+
+### Information Systems & Development
+
+- Relational Databases
+- Software Development Life Cycle (SDLC)
+- Object-Oriented Programming (OOP)
+- Software Architecture
+- Flask, JavaScript, HTML/CSS
+- C, C++
+- Git, GitHub, VS Code
+
+### IT Systems
+
+- Windows 10/11 and Linux
+- TCP/IP and DNS
+- Technical Troubleshooting
+- Root Cause Analysis
+- Technical Documentation
+- Cybersecurity Awareness
+
+## Featured Projects
+
+### Cyclistic Bike-Share Analytics Case Study
+
+**Technologies:** Python, SQL, Tableau
+
+- Cleaned, transformed, and aggregated 100,000+ ride records.
+- Analyzed customer usage patterns.
+- Developed interactive Tableau dashboards comparing annual members and casual riders.
+- Generated insights to support marketing decisions and business reporting.
+
+### Alive - Habit Tracker Web Application
+
+**Technologies:** Python, Flask, SQL, JavaScript
+
+- Developed a full-stack web application.
+- Designed a normalized relational database with 4 tables.
+- Implemented 12+ backend routes.
+- Developed follower voting, photo upload validation, and check-in functionality.
+- Applied business rules and database management principles.
+
+### IT Help Desk Troubleshooting Lab
+
+**Technologies:** Windows, Networking, Technical Support
+
+- Simulated and documented 7 technical support tickets.
+- Troubleshot connectivity, DNS, Windows performance, account lockouts, Office crashes, printers, and phishing issues.
+- Applied root cause analysis and resolution testing.
+- Used ipconfig, ping, nslookup, Event Viewer, and Task Manager.
+
+## Education
+
+**Kent State University**
+
+- B.S. in Computer Information Systems
+- Minor in Game Programming
+- Expected Graduation: December 2027
+- Associate of Science - December 2024
+
+## Certifications
+
+- CS50x: Introduction to Computer Science - Harvard University (2026)
+- Google Data Analytics Professional Certificate - Google / Coursera (2026)
+
+## Languages
+
+- English - Fluent
+- Portuguese - Native
+- French - Elementary
+
+## Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/caio-vieira-deslandes-40a06a285)
+- Email: cvieirad@kent.edu
+
+Open to Summer 2027 internship opportunities in Information Systems, Data Analytics, Business Systems, and related technology fields.
